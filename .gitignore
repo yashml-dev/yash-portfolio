@@ -1,0 +1,92 @@
+# Dependencies and generated output
+node_modules/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs, caches, and coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.cache/
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Original website creator's resume and captured source bundle
+/yash1.pdf
+/chunk-tgk5ss4f.js
+/chunk-0kwz37s7.css
+/portfolio-bubble-logo-assets (1)/
+
+# Unreferenced original-owner assets in the current source tree
+/src/assets/AI_send.png
+/src/assets/CreditCard.png
+/src/assets/avatar-pvc.png
+/src/assets/bubblenavbar.png
+/src/assets/character.png
+/src/assets/dyson.png
+/src/assets/fensory-logo.png
+/src/assets/kraneapps-logo.png
+/src/assets/nomi-mascot.png
+/src/assets/Predict-Pro.png
+/src/assets/spidey-fifa.png
+/src/assets/superteam-logo.png
+/src/assets/talkamore-logo.png
+/src/assets/talkamore-phones.webp
+/src/assets/talkamore-web.jpg
+/src/assets/stack/figma.webp
+/src/assets/stack/gsap.webp
+/src/assets/stack/motion.webp
+/src/assets/stack/nextjs.webp
+/src/assets/stack/node.webp
+/src/assets/stack/react.webp
+/src/assets/stack/rive.webp
+/src/assets/stack/tailwind.webp
+/src/assets/stack/threejs.webp
+/src/assets/stack/typescript.webp
+
+# Redundant downloaded copies at the repository root; app uses src/assets copies
+/avatar-pvc-ppt17sfk.png
+/character-t4zph4s2.png
+/fensory-logo-g80d5m0f.png
+/figma-f85gp8fr.webp
+/github-pvc-wqjmmfyc.png
+/gsap-phs44r2h.webp
+/hero-caution-yb2byj1c.webp
+/hero-cone-y7ze0wgf.webp
+/kraneapps-logo-p4vx8nv7.png
+/linkedin-pvc-dds94gz5.png
+/motion-ejg2ek1m.webp
+/nextjs-jztx9rdm.webp
+/node-9nm7524p.webp
+/nomi-mascot-d38vv03b.png
+/Predict-Pro-ej61f8zj.png
+/react-0814t6dz.webp
+/resume-pvc-vwam7w82.png
+/rive-81vwttyy.webp
+/superteam-logo-rg66qqk4.png
+/tailwind-jkyqwcrb.webp
+/talkamore-logo-bkgpeka5.png
+/talkamore-phones-v92kzv6z.webp
+/talkamore-web-d07bx8vh.jpg
+/threejs-ftjwypyv.webp
+/typescript-7er82qrn.webp
+/x-pvc-f92ndth2.png
+/yash-leather-w3rhrcvd.png
